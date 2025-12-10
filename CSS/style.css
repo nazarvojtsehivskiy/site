@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 100%;
+  background-color: #a3d8f4; /* твій вибраний колір */
+}
+ul {
+  margin: 0;
+  padding: 0;
+}
+ul li {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+}
+header {
+  padding: 50px 0;
+  background-color: #82c4c3; /* з палітри */
+}
+h1, h2 {
+  color: grey;
+  text-align: center;
+}
+nav {
+  background-color: #247ba0;
+  border-color: #247ba0;
+  min-height: 64px;
+}
+nav li {
+  float: left;
+  width: 100px;
+}
+nav a {
+  display: block;
+  color: #ffffff; /* контрастний колір до фону */
+  line-height: 4em;
+  font-weight: bold;
+  text-align: center;
+}
+nav li a:hover {
+  color: #247ba0;
+  background-color: #ffffff; /* змінює колір при наведенні */
+}
+p {
+  font-size: 16px;
+  line-height: 1.3em;
+  margin-top: 0.1em;
+  margin-bottom: 0;
+  color: #082567; /* контрастний колір до фону */
+}
+
+footer {
+  background-color: #247ba0;
+  color: #ffffff;
+  padding: 20px 0;
+  margin-top: 30px;
+}
+
+.img {
+    width: 50px;
+    hight: 50px;
+}
+.left {
+    float: left;
+}
+.right {
+    float: right;
+}
+.inline-img img{
+    width: 250px;
+    display: inline-block;
+    height: 250px;
+    border-radius:15px;
+    box-shadow: 2px 3px 5px rgba(0,0,0,0.5)
+    transform: scale(0.95);
+    transition: .3c;
+    max-width: 35%;
+
+}
+
+.square{
+    width: 90px;
+    height: 90px;
+    margin: 30px auto;
+    background-color: #0047ff;
+    animation-name: spin;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    25% { background-color: yellow; }
+    100% { transform: rotate(360deg); }
+}
+ transform: scale(0.95);
+	transition: .3c;
+    max-width: 35%;
+.inline-img img:hover{
+	transform: scale(1);
